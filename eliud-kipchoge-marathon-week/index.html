@@ -85,6 +85,9 @@ a[style*="font-size: 1"]:not([style*="padding"]):not([style*="margin"]),[style*=
 .mf .fg a{padding-top:9px;padding-bottom:9px}
 }
 @media(max-width:700px){a.rw{display:block!important}a.rw>span{display:inline-block;margin:8px 14px 0 0}a.rw>span:nth-of-type(2):after{content:" days"}a.rw>span:nth-of-type(4):after{content:" kcal"}}
+.fsw,.flab{display:none}
+@media(max-width:700px){.fsw{display:block;position:absolute;opacity:0;width:1px;height:1px;margin:0}.fbox{max-height:72px;overflow:hidden;margin-bottom:10px!important}.fsw:checked~.fbox{max-height:none}.flab{display:inline-block;padding:12px 0;margin-bottom:10px;font:600 14px Archivo,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.flab .fl{display:none}.fsw:checked~.flab .fm{display:none}.fsw:checked~.flab .fl{display:inline}.fsw:focus-visible~.flab{outline:2px solid #0d0d0c}
+.wr{padding:14px 16px}.wr>*{padding:2px 0!important}.wr>:last-child:not(:empty):before{content:"Accessories: ";font-weight:600}}
 .app p a,.app li a{text-decoration:underline!important;text-underline-offset:3px}#pre .app a{color:#466200}</style>
 <script>(function(){var d=document.documentElement,f=function(){d.style.setProperty('--vw',d.clientWidth+'px')};f();addEventListener('resize',f);addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(d)})()</script>
 </head>
@@ -392,11 +395,13 @@ a[style*="font-size: 1"]:not([style*="padding"]):not([style*="margin"]),[style*=
       <span onClick="{{ goStart }}" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#466200;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;border-bottom:1px solid #0d0d0c">Not sure where to start? →</span>
     </div>
     <input ref="{{ searchRef }}" type="search" aria-label="Search programs" value="{{ query }}" onChange="{{ setQuery }}" placeholder="Search a name, a trainer, an exercise" style="width:100%;max-width:520px;padding:14px 16px;border:1px solid #8a8a7c;background:#ffffff;color:#0d0d0c;font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:18px;box-sizing:border-box" />
-    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px">
+    <input class="fsw" id="fsw" type="checkbox" aria-label="Show all filters" />
+    <div class="fbox" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px">
       <sc-for list="{{ filters }}" as="f" hint-placeholder-count="6">
         <span onClick="{{ f.pick }}" style="border:1px solid {{ f.border }};background:{{ f.bg }};color:{{ f.fg }};padding:7px 13px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer">{{ f.label }}</span>
       </sc-for>
     </div>
+    <label class="flab" for="fsw"><span class="fm">More filters</span><span class="fl">Fewer filters</span></label>
     <div style="border:1px solid #cfccbd">
       <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
         <div style="display:grid;grid-template-columns:{{ browseCols }};padding:12px 18px;background:#f1efe4;font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:#5f5f55">
@@ -521,7 +526,7 @@ a[style*="font-size: 1"]:not([style*="padding"]):not([style*="margin"]),[style*=
           </div>
         </sc-if>
         <sc-for list="{{ p.week }}" as="d" hint-placeholder-count="7">
-          <div style="display:grid;grid-template-columns:{{ weekCols }};border-top:1px solid #dedbcc;align-items:start">
+          <div class="wr" style="display:grid;grid-template-columns:{{ weekCols }};border-top:1px solid #dedbcc;align-items:start">
             <div style="padding:16px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#466200;letter-spacing:0.08em">{{ d.day }}</div>
             <div style="padding:16px;font-family:'Archivo Narrow',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase">{{ d.focus }}</div>
             <div style="padding:16px;font-size:14px;line-height:1.6;color:#1c1c19">{{ d.main }}</div>

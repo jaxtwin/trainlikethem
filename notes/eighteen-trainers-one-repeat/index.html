@@ -70,6 +70,9 @@ a[style*="font-size: 1"]:not([style*="padding"]):not([style*="margin"]),[style*=
 .mf .fg a{padding-top:9px;padding-bottom:9px}
 }
 @media(max-width:700px){a.rw{display:block!important}a.rw>span{display:inline-block;margin:8px 14px 0 0}a.rw>span:nth-of-type(2):after{content:" days"}a.rw>span:nth-of-type(4):after{content:" kcal"}}
+.fsw,.flab{display:none}
+@media(max-width:700px){.fsw{display:block;position:absolute;opacity:0;width:1px;height:1px;margin:0}.fbox{max-height:72px;overflow:hidden;margin-bottom:10px!important}.fsw:checked~.fbox{max-height:none}.flab{display:inline-block;padding:12px 0;margin-bottom:10px;font:600 14px Archivo,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.flab .fl{display:none}.fsw:checked~.flab .fm{display:none}.fsw:checked~.flab .fl{display:inline}.fsw:focus-visible~.flab{outline:2px solid #0d0d0c}
+.wr{padding:14px 16px}.wr>*{padding:2px 0!important}.wr>:last-child:not(:empty):before{content:"Accessories: ";font-weight:600}}
 
 .shr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}.shr button,.shr a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;padding:0}.shr button:hover,.shr a:hover{background:#c8ff3d;color:#0d0d0c}.smsg{font-size:13px;color:var(--mut)}.cv .shr{justify-content:center}@media(max-width:800px){.cv .shr{justify-content:flex-start}}
 .art{font-size:19px;line-height:1.65}.art p{margin:0 0 20px}.art a:not(.c){text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px;text-decoration-color:#8fbf00}.art section>h2{font-size:32px;text-transform:none;margin:44px 0 14px;line-height:1.05;scroll-margin-top:20px}
