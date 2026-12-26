@@ -48,7 +48,7 @@ export const details = {
     imgPos: "26% 42%",
     kicker: "Hybrid · run + calisthenics",
     title: "David Goggins — volume base",
-    intro: "Running mileage carried by bodyweight strength work, with two sessions most days and stretching treated as training rather than an afterthought. The distinguishing feature is not the design — it is the volume, and the fact that it is run through discomfort rather than around it.",
+    intro: "Running mileage carried by bodyweight strength work, with two sessions most days and stretching treated as training rather than an afterthought.\n\nThe distinguishing feature is not the design — it is the volume, and the fact that it is run through discomfort rather than around it.",
     sources: "Compiled from Goggins' own accounts and published interviews, 2018–2020. Documented, not endorsed — we have no affiliation with anyone profiled here.",
     stats: [
       { v: "6", k: "days / week" },
@@ -91,7 +91,7 @@ export const details = {
     imgPos: "50% 24%",
     kicker: "Bro split · off-season",
     title: "Dwayne Johnson — off-season week",
-    intro: "Six days, one muscle group per session, and a 4 am start before anything else in the day happens. Volume is high and loads are moderate by powerlifting standards — the work is done in the 8 to 12 rep range with short rest, and the cardio sits at the front of the morning rather than after the lift.",
+    intro: "Six days, one muscle group per session, and a 4 am start before anything else in the day happens.\n\nVolume is high and loads are moderate by powerlifting standards — the work is done in the 8 to 12 rep range with short rest, and the cardio sits at the front of the morning rather than after the lift.",
     sources: "Compiled from Johnson's own posts and published magazine breakdowns, 2016–2023. Documented, not endorsed — we have no affiliation with anyone profiled here.",
     stats: [
       { v: "6", k: "days / week" },
@@ -136,7 +136,7 @@ export const details = {
         credit: "",
         kicker: "Push / pull / legs · role prep",
         title: "Chris Hemsworth — Thor mass block",
-        intro: "Built with trainer Luke Zocchi across the Thor films. Short sessions — often under an hour — run six days a week, with heavy compounds early in the week and higher-rep pump work later. The calories, not the training, are what most people underestimate.",
+        intro: "Built with trainer Luke Zocchi across the Thor films. Short sessions — often under an hour — run six days a week, with heavy compounds early in the week and higher-rep pump work later.\n\nThe calories, not the training, are what most people underestimate.",
         stats: [
           { v: "6", k: "days / week" },
           { v: "4,500", k: "kcal / day" },
@@ -220,13 +220,13 @@ export const details = {
           {
             "label": "2023–24 · Deadpool & Wolverine",
             "head": "Becoming Wolverine again, at 55",
-            "body": "Trained by Beth Lewis and Michael Ryan, and posted along the way. What he showed: deadlifts, curls, planks with Lewis spotting, and a 2,000 m row in 6:54.1. Food was the hard part by his account. He was at 4,500–5,000 kcal in January 2023 while still on Broadway, and in March posted a six-meal day from his chef, Mario Spina, of black bass, salmon, two chicken burgers and two sirloins, reported at over 8,000 kcal. For about a year and a half someone else prepared his meals and counted his macros. Asked on CNN in 2023 whether he had used steroids, he said no. No session-by-session program was published, so we don't print one.",
+            "body": "Trained by Beth Lewis and Michael Ryan, and posted along the way. What he showed: deadlifts, curls, planks with Lewis spotting, and a 2,000 m row in 6:54.1. Food was the hard part by his account.\n\nHe was at 4,500–5,000 kcal in January 2023 while still on Broadway, and in March posted a six-meal day from his chef, Mario Spina, of black bass, salmon, two chicken burgers and two sirloins, reported at over 8,000 kcal.\n\nFor about a year and a half someone else prepared his meals and counted his macros. Asked on CNN in 2023 whether he had used steroids, he said no. No session-by-session program was published, so we don't print one.",
             "src": "His Instagram posts and interviews, 2023–24, as reported by Variety (Mar 2023), Looper, ABC News and Fox News (Sept 2024) and TechRadar."
           },
           {
             "label": "2026 · Training now",
             "head": "Rowing tests and chain push-ups",
-            "body": "Still with Beth Lewis, and still posting. Rowing is the constant and he uses timed tests to track it: 5,000 m in 18:31.5 early in the year, 10,000 m in 38:22.2 in May, and a 2,000 m under seven minutes in July. Strength work he has posted includes deficit push-ups with his hands on weight plates and chains across his back. His caption on that one: \"Best to stay fit rather than chase it.\" Five-day splits attributed to him online this year are not sourced to him or his trainer, so we don't print them.",
+            "body": "Still with Beth Lewis, and still posting. Rowing is the constant and he uses timed tests to track it: 5,000 m in 18:31.5 early in the year, 10,000 m in 38:22.2 in May, and a 2,000 m under seven minutes in July.\n\nStrength work he has posted includes deficit push-ups with his hands on weight plates and chains across his back.\n\nHis caption on that one: \"Best to stay fit rather than chase it.\" Five-day splits attributed to him online this year are not sourced to him or his trainer, so we don't print them.",
             "src": "His Instagram posts, 2026, as reported by British Rowing (Feb), IANS (May), Fitness Volt and Yardbarker (July) and CinemaBlend."
           }
         ],
@@ -241,11 +241,11 @@ export const details = {
           },
           {
             "q": "What did Hugh Jackman eat for Wolverine?",
-            "a": "About 3,600 kcal across six meals in the 2013 block, listed above. For Deadpool & Wolverine he posted a six-meal day reported at over 8,000 kcal, and has said his meals were prepared and his macros counted by someone else for about a year and a half."
+            "a": "About 3,600 kcal across six meals in the 2013 block, listed above.\n\nFor Deadpool & Wolverine he posted a six-meal day reported at over 8,000 kcal, and has said his meals were prepared and his macros counted by someone else for about a year and a half."
           },
           {
             "q": "How did he train for Deadpool & Wolverine?",
-            "a": "With trainers Beth Lewis and Michael Ryan, built on heavy lifting, rowing and a large prepared-meal surplus. He posted the work but no program was published, so we describe it rather than print a week. See \"Since then\" above."
+            "a": "With trainers Beth Lewis and Michael Ryan, built on heavy lifting, rowing and a large prepared-meal surplus.\n\nHe posted the work but no program was published, so we describe it rather than print a week. See \"Since then\" above."
           },
           {
             "q": "How does Hugh Jackman train now?",
@@ -264,7 +264,7 @@ export const details = {
         credit: "",
         kicker: "Bro split · golden era",
         title: "Arnold Schwarzenegger — golden era",
-        intro: "The double-split week from the 1970s Gold's Gym era: each muscle group trained twice, morning and evening sessions, six days a week. It is more volume than almost anyone can recover from, and it is published exactly as it was run.",
+        intro: "The double-split week from the 1970s Gold's Gym era: each muscle group trained twice, morning and evening sessions, six days a week.\n\nIt is more volume than almost anyone can recover from, and it is published exactly as it was run.",
         sources: "From Schwarzenegger's published training program, 1977, and later reprints. Documented, not endorsed — we have no affiliation with anyone profiled here.",
         stats: [
           { v: "6", k: "days / week" },
@@ -442,8 +442,8 @@ export const summaries = {
     "img": "p1792539842449-tyson.webp",
     "alt": "Mike Tyson in the ring wearing the WBC, WBA and IBF heavyweight belts and red gloves",
     "imgPos": "50% 20%",
-    "intro": "Six days a week in Catskill, New York, under Cus D'Amato and, after D'Amato's death in 1985, Kevin Rooney. The reported day starts with roadwork before dawn, puts sparring at midday, adds bag, pad and rope rounds in the afternoon, and threads bodyweight calisthenics through all of it in repeated sets. Loaded work was limited to shrugs. It took him to the heavyweight title at 20, in November 1986.",
-    "sources": "Assembled from accounts of the D'Amato and Rooney camps, Tyson's own memoir and interviews, and the 2008 documentary. The daily rep totals that circulate online have no dated primary source we could trace, so they are given as reported per-set figures, not as a prescription. Documented, not endorsed.",
+    "intro": "Six days a week in Catskill, New York, under Cus D'Amato and, after D'Amato's death in 1985, Kevin Rooney.\n\nThe reported day starts with roadwork before dawn, puts sparring at midday, adds bag, pad and rope rounds in the afternoon, and threads bodyweight calisthenics through all of it in repeated sets.\n\nLoaded work was limited to shrugs. It took him to the heavyweight title at 20, in November 1986.",
+    "sources": "Assembled from accounts of the D'Amato and Rooney camps, Tyson's own memoir and interviews, and the 2008 documentary.\n\nThe daily rep totals that circulate online have no dated primary source we could trace, so they are given as reported per-set figures, not as a prescription. Documented, not endorsed.",
     "trail": [
       {
         "src": "D'Amato and Rooney camp accounts, 1982–88",
@@ -470,7 +470,7 @@ export const summaries = {
       },
       {
         "q": "How many sit-ups did Mike Tyson do a day?",
-        "a": "The figure that circulates is 2,000, alongside 500 push-ups, 500 dips and 500 shrugs. We could not trace it to a dated primary source. The more conservative version is sets of 200 sit-ups and 50 each of push-ups, dips and shrugs, repeated through the day. Treat both as reported, not verified."
+        "a": "The figure that circulates is 2,000, alongside 500 push-ups, 500 dips and 500 shrugs. We could not trace it to a dated primary source.\n\nThe more conservative version is sets of 200 sit-ups and 50 each of push-ups, dips and shrugs, repeated through the day. Treat both as reported, not verified."
       },
       {
         "q": "Did Mike Tyson lift weights?",
@@ -488,103 +488,103 @@ export const summaries = {
   },
   "Ryan Reynolds — Deadpool block": {
     intro:
-      "Eight years of the same role, trained as maintenance punctuated by ramps. The reported work is an upper/lower rotation five days a week with an emphasis on shoulder health and mobility alongside the lifting — his trainer has been consistent that the goal was a physique that could survive the stunt schedule. Later rounds reportedly leaned harder on conditioning, with calories moderate rather than high.",
+      "Eight years of the same role, trained as maintenance punctuated by ramps.\n\nThe reported work is an upper/lower rotation five days a week with an emphasis on shoulder health and mobility alongside the lifting — his trainer has been consistent that the goal was a physique that could survive the stunt schedule.\n\nLater rounds reportedly leaned harder on conditioning, with calories moderate rather than high.",
     sources:
       "Assembled from interviews with his trainer across the Deadpool films. No complete published week or meal plan exists. Documented, not endorsed."
   },
   "Scarlett Johansson — Black Widow": {
     intro:
-      "Athletic prep built for stunt work. Reported training is full-body strength five days a week alongside fight choreography and gymnastics-style bodyweight work, with the emphasis on being able to do the sequences rather than on how the result photographed. Calories moderate, and the shoot itself supplying a large part of the weekly load.",
+      "Athletic prep built for stunt work. Reported training is full-body strength five days a week alongside fight choreography and gymnastics-style bodyweight work, with the emphasis on being able to do the sequences rather than on how the result photographed.\n\nCalories moderate, and the shoot itself supplying a large part of the weekly load.",
     sources:
       "Assembled from interviews with her trainer and press coverage around the Marvel films. Session structure and diet were not published in full. Documented, not endorsed."
   },
   "Jason Statham — circuit weeks": {
     intro:
-      "One of the few here with a genuinely published program. The reported structure is a rotating set of circuit-style sessions — varied deliberately so no week repeats — mixing lifting, rowing, and interval conditioning at a pace that keeps the heart rate high throughout. His trainer's account emphasises that boredom was treated as a training problem, and that the variety was the design rather than a lack of it.",
+      "One of the few here with a genuinely published program.\n\nThe reported structure is a rotating set of circuit-style sessions — varied deliberately so no week repeats — mixing lifting, rowing, and interval conditioning at a pace that keeps the heart rate high throughout.\n\nHis trainer's account emphasises that boredom was treated as a training problem, and that the variety was the design rather than a lack of it.",
     sources:
-      "Drawn from a program published with his trainer around 2010, plus interviews since. Enough was published that we intend to write this one out in full — the summary stands until we can verify the complete week. Documented, not endorsed."
+      "Drawn from a program published with his trainer around 2010, plus interviews since.\n\nEnough was published that we intend to write this one out in full — the summary stands until we can verify the complete week. Documented, not endorsed."
   },
   "Ronnie Coleman — Mr. Olympia era": {
     intro:
-      "Published, extreme, and chemically assisted, and all three facts matter. The routine is a high-volume bodybuilding split, six days a week, twice-daily in parts of the year, with very heavy loading on the basic movements and calories in the region of 5,500 a day across many meals. It is included because it is a documented part of the sport's record. It is not a program to run, and the enhanced context is not optional information.",
+      "Published, extreme, and chemically assisted, and all three facts matter.\n\nThe routine is a high-volume bodybuilding split, six days a week, twice-daily in parts of the year, with very heavy loading on the basic movements and calories in the region of 5,500 a day across many meals.\n\nIt is included because it is a documented part of the sport's record. It is not a program to run, and the enhanced context is not optional information.",
     sources:
-      "Drawn from programs published during his competitive career, 2003 era. Documented, not endorsed — professional bodybuilding at this level involves pharmacology this site does not cover and does not recommend, and the training volume assumes it."
+      "Drawn from programs published during his competitive career, 2003 era.\n\nDocumented, not endorsed — professional bodybuilding at this level involves pharmacology this site does not cover and does not recommend, and the training volume assumes it."
   },
   "Frank Zane — classic proportion": {
     intro:
-      "A 1979 program from the era before mass became the sport's only currency, and the priorities show. The published work is a push/pull/legs rotation six days a week, moderate loads, high attention to symmetry and waist control, and a diet notably lower in calories than modern bodybuilding practice. Of the historical programs in this library, this is the one that reads closest to something a natural lifter could adapt.",
+      "A 1979 program from the era before mass became the sport's only currency, and the priorities show.\n\nThe published work is a push/pull/legs rotation six days a week, moderate loads, high attention to symmetry and waist control, and a diet notably lower in calories than modern bodybuilding practice.\n\nOf the historical programs in this library, this is the one that reads closest to something a natural lifter could adapt.",
     sources:
       "Drawn from his published training material from the late 1970s. We intend to write this one out in full — the summary stands until the complete week is verified against the original. Documented, not endorsed."
   },
   "Katie Ledecky — dryland support": {
     intro:
-      "Three dryland sessions a week, and the number is the point: the swimming is the program and the gym exists to serve it. Reported work is full-body strength, trunk and shoulder stability, and enough loading to support the water volume without adding fatigue to it. Calories run high against the swimming load rather than the lifting. For anyone whose main sport is not lifting, the ratio here is the useful lesson.",
+      "Three dryland sessions a week, and the number is the point: the swimming is the program and the gym exists to serve it.\n\nReported work is full-body strength, trunk and shoulder stability, and enough loading to support the water volume without adding fatigue to it.\n\nCalories run high against the swimming load rather than the lifting. For anyone whose main sport is not lifting, the ratio here is the useful lesson.",
     sources:
-      "Assembled from press interviews and published coverage. Elite swimming programs are not released in session detail, and the pool work — the majority of the training — is not something we could print as a gym week. Documented, not endorsed."
+      "Assembled from press interviews and published coverage.\n\nElite swimming programs are not released in session detail, and the pool work — the majority of the training — is not something we could print as a gym week. Documented, not endorsed."
   },
   "Novak Djokovic — movement week": {
     intro:
-      "Movement quality treated as the primary training target. Reported components are mobility and flexibility work daily, tennis-specific movement drills, elastic and band work, and lifting kept light and speed-focused rather than heavy. Diet has been publicly discussed at length and is gluten-free and largely plant-based. The reported through-line across many years is longevity — training arranged so the career outlasts the peak rather than defining it.",
+      "Movement quality treated as the primary training target. Reported components are mobility and flexibility work daily, tennis-specific movement drills, elastic and band work, and lifting kept light and speed-focused rather than heavy.\n\nDiet has been publicly discussed at length and is gluten-free and largely plant-based. The reported through-line across many years is longevity — training arranged so the career outlasts the peak rather than defining it.",
     sources:
       "Assembled from press interviews and his own published comments on training and diet. No session-level program has been released. Documented, not endorsed."
   },
   "Idris Elba — kickboxing camp": {
     intro:
-      "Unusually well documented, because the year of training was filmed as a series. Reported work is kickboxing skill sessions, conditioning, and supporting strength work five days a week, built from an amateur starting point toward a single sanctioned fight. The value here is the arc — a beginner's year in a combat sport, recorded as it happened rather than reconstructed afterwards.",
+      "Unusually well documented, because the year of training was filmed as a series.\n\nReported work is kickboxing skill sessions, conditioning, and supporting strength work five days a week, built from an amateur starting point toward a single sanctioned fight.\n\nThe value here is the arc — a beginner's year in a combat sport, recorded as it happened rather than reconstructed afterwards.",
     sources:
       "Assembled from the documented series and interviews around it, 2016. Session-by-session programming was not published, so no week is printed. Documented, not endorsed."
   },
   "Jessica Biel — long-term base": {
     intro:
-      "Four sessions a week, sustained across years rather than run as a block, which makes this the most ordinary program in the library and possibly the most useful. Reported work is an upper/lower rotation with real loading — trap-bar deadlifts, weighted carries, single-leg work — under a trainer known for unglamorous programming. No prep deadline, no target weight, calories moderate. It documents what maintaining strength actually looks like when nothing is being filmed.",
+      "Four sessions a week, sustained across years rather than run as a block, which makes this the most ordinary program in the library and possibly the most useful.\n\nReported work is an upper/lower rotation with real loading — trap-bar deadlifts, weighted carries, single-leg work — under a trainer known for unglamorous programming.\n\nNo prep deadline, no target weight, calories moderate. It documents what maintaining strength actually looks like when nothing is being filmed.",
     sources:
       "Assembled from her trainer's public posts and interviews, 2018 onward. Individual exercises are well documented but a complete week was never published as a program. Documented, not endorsed."
   },
   "Jason Momoa — Aquaman build": {
     intro:
-      "The least gym-shaped program in the library. Rock climbing is reported as the backbone rather than an accessory, with lifting arranged around it and a lot of the conditioning happening outdoors. Calories ran high to support a big frame and a physical shoot. What it documents is that a recognisable build can come from something other than a structured split — and that the climbing carried the upper-body work most programs get from pulling exercises.",
+      "The least gym-shaped program in the library. Rock climbing is reported as the backbone rather than an accessory, with lifting arranged around it and a lot of the conditioning happening outdoors.\n\nCalories ran high to support a big frame and a physical shoot.\n\nWhat it documents is that a recognisable build can come from something other than a structured split — and that the climbing carried the upper-body work most programs get from pulling exercises.",
     sources:
       "Assembled from press interviews around the Aquaman films. No structured program was ever published — by his own account much of it was not structured — so no week is printed. Documented, not endorsed."
   },
   "Tom Hardy — Warrior weight gain": {
     intro:
-      "A deliberate weight gain of roughly two stone for a wrestling role, then a deliberate loss afterwards, both inside a year. The reported training is a conventional bodybuilding split five days a week, with the eating doing most of the work — high calories, frequent meals, and the gain accepted as partly fat rather than chased as lean mass. He has since spoken about the toll of repeated body recomposition for roles, which belongs in the record alongside the routine.",
+      "A deliberate weight gain of roughly two stone for a wrestling role, then a deliberate loss afterwards, both inside a year.\n\nThe reported training is a conventional bodybuilding split five days a week, with the eating doing most of the work — high calories, frequent meals, and the gain accepted as partly fat rather than chased as lean mass.\n\nHe has since spoken about the toll of repeated body recomposition for roles, which belongs in the record alongside the routine.",
     sources:
       "Assembled from press interviews around the film and his later comments on transformations. No published week or meal plan exists. Documented, not endorsed — rapid gain and loss cycles carry real costs."
   },
   "Chris Evans — Captain America": {
     intro:
-      "A build block run across nearly a decade of films, which changed its character over time. The early reported work is heavy upper/lower training with high calories to add visible size for the first film; the later years read more as maintenance — holding the frame between productions rather than rebuilding it each time. His trainer has described the priority as symmetry and posture over raw mass, since the costume showed everything.",
+      "A build block run across nearly a decade of films, which changed its character over time.\n\nThe early reported work is heavy upper/lower training with high calories to add visible size for the first film; the later years read more as maintenance — holding the frame between productions rather than rebuilding it each time.\n\nHis trainer has described the priority as symmetry and posture over raw mass, since the costume showed everything.",
     sources:
       "Assembled from interviews with his trainer across the Marvel films. Session detail and macros were not published as a complete program. Documented, not endorsed."
   },
   "Kumail Nanjiani — Eternals": {
     intro:
-      "A year of training from an untrained starting point, which makes it the most replicable prep in this library and the one with the most honest public account. Reported work is a push/pull/legs split six days a week, calories tracked carefully, and a slow build rather than a crash. He has been openly critical of how the result was received and clear that he had resources — trainers, chefs, time — that make the outcome unrepresentative. That caveat is part of the documentation.",
+      "A year of training from an untrained starting point, which makes it the most replicable prep in this library and the one with the most honest public account.\n\nReported work is a push/pull/legs split six days a week, calories tracked carefully, and a slow build rather than a crash.\n\nHe has been openly critical of how the result was received and clear that he had resources — trainers, chefs, time — that make the outcome unrepresentative. That caveat is part of the documentation.",
     sources:
       "Assembled from his own posts and interviews with his trainer. No set-and-rep program was published, so no week is printed. Documented, not endorsed — read his own comments on the process."
   },
   "Mark Wahlberg — 4 am block": {
     intro:
-      "Famous for the schedule rather than the training. The publicly posted daily routine starts before four, stacks two training sessions with recovery work, cryotherapy and meals at fixed times, and ends early. The lifting itself is a conventional push/pull/legs rotation; what is documented is an entire day arranged around it, which is only possible with a particular kind of job.",
+      "Famous for the schedule rather than the training. The publicly posted daily routine starts before four, stacks two training sessions with recovery work, cryotherapy and meals at fixed times, and ends early.\n\nThe lifting itself is a conventional push/pull/legs rotation; what is documented is an entire day arranged around it, which is only possible with a particular kind of job.",
     sources:
       "Assembled from his own posted daily schedules and interviews. The posts give timings rather than sets and reps, so no week is printed. Documented, not endorsed."
   },
   "Sylvester Stallone — Rocky IV era": {
     intro:
-      "A historical record from 1985, and it should be read as one. His own accounts describe training twice a day, six days a week, very high volume, and a body-fat level low enough that he has since called it unsustainable and unwise. The training is a classic bodybuilding split; the calorie figure is low against the workload, which is the part that dates it. Included because it is documented, not because it is a model.",
+      "A historical record from 1985, and it should be read as one. His own accounts describe training twice a day, six days a week, very high volume, and a body-fat level low enough that he has since called it unsustainable and unwise.\n\nThe training is a classic bodybuilding split; the calorie figure is low against the workload, which is the part that dates it. Included because it is documented, not because it is a model.",
     sources:
       "Assembled from his own published accounts of the period. Standards for both training and nutrition have moved substantially since. Documented, not endorsed — this one is a historical artifact."
   },
   "Simone Biles — conditioning week": {
     intro:
-      "Gymnastics conditioning, which looks nothing like a gym program. Reported work is six days a week of skill practice with strength built into it — bodyweight strength at extreme ranges, trunk and shoulder work, and plyometric loading — rather than sessions separated into lifting and sport. Volume is very high and managed by coaching staff against competition and skill acquisition. The transferable part is the emphasis on strength at end range rather than strength under a bar.",
+      "Gymnastics conditioning, which looks nothing like a gym program.\n\nReported work is six days a week of skill practice with strength built into it — bodyweight strength at extreme ranges, trunk and shoulder work, and plyometric loading — rather than sessions separated into lifting and sport.\n\nVolume is very high and managed by coaching staff against competition and skill acquisition. The transferable part is the emphasis on strength at end range rather than strength under a bar.",
     sources:
-      "Assembled from press interviews and published coverage of her training. Elite gymnastics programs are not released session by session, so no week is printed. Documented, not endorsed — the volumes here are not a starting point for anyone."
+      "Assembled from press interviews and published coverage of her training. Elite gymnastics programs are not released session by session, so no week is printed.\n\nDocumented, not endorsed — the volumes here are not a starting point for anyone."
   },
   "Conor McGregor — fight camp": {
     intro:
-      "A camp, which means a defined window with a weight target at the end of it. Reported components across camps are movement and mobility work, striking and sparring, conditioning in short high-intensity blocks, and lifting kept light and fast. The distinguishing feature is the weight cut in the final week — a competitive necessity documented repeatedly, and the single least advisable thing here for anyone not fighting.",
+      "A camp, which means a defined window with a weight target at the end of it.\n\nReported components across camps are movement and mobility work, striking and sparring, conditioning in short high-intensity blocks, and lifting kept light and fast.\n\nThe distinguishing feature is the weight cut in the final week — a competitive necessity documented repeatedly, and the single least advisable thing here for anyone not fighting.",
     sources:
       "Assembled from camp reporting and interviews across several fights. Camps are not published in session detail. Documented, not endorsed — do not attempt a competitive weight cut without medical supervision.",
     trail: [
@@ -595,27 +595,27 @@ export const summaries = {
   },
   "Tia-Clair Toomey — CrossFit block": {
     intro:
-      "The most genuinely published training in this library. Olympic lifting, gymnastics skill work, and conditioning run across two or three sessions a day, six days a week, with the mix shifting through the season toward competition. Strength numbers are a matter of public record rather than report. The volume is the point and also the barrier: this is a full-time athlete's week.",
+      "The most genuinely published training in this library. Olympic lifting, gymnastics skill work, and conditioning run across two or three sessions a day, six days a week, with the mix shifting through the season toward competition.\n\nStrength numbers are a matter of public record rather than report. The volume is the point and also the barrier: this is a full-time athlete's week.",
     sources:
-      "Drawn from published training content and competition records, 2021 onward. Full daily programming has appeared publicly in places, and we intend to write this one out properly — the summary stands until we can source a complete week rather than a representative one. Documented, not endorsed."
+      "Drawn from published training content and competition records, 2021 onward.\n\nFull daily programming has appeared publicly in places, and we intend to write this one out properly — the summary stands until we can source a complete week rather than a representative one. Documented, not endorsed."
   },
   "Michael B. Jordan — Creed hybrid": {
     intro:
-      "Boxing and bodybuilding running in the same week, which is why it reads as a hybrid rather than a split. The reported shape is two sessions on most days across a long prep — lifting to build the frame the role needed, boxing work and conditioning to keep it looking like a fighter's body rather than a gym body. Volume climbed as filming approached and calories were held moderate against the workload, so the visible result came from the gap between the two rather than from either alone. Sequels shifted the emphasis toward keeping the physique while the boxing work got sharper.",
+      "Boxing and bodybuilding running in the same week, which is why it reads as a hybrid rather than a split.\n\nThe reported shape is two sessions on most days across a long prep — lifting to build the frame the role needed, boxing work and conditioning to keep it looking like a fighter's body rather than a gym body.\n\nVolume climbed as filming approached and calories were held moderate against the workload, so the visible result came from the gap between the two rather than from either alone.\n\nSequels shifted the emphasis toward keeping the physique while the boxing work got sharper.",
     sources:
-      "Assembled from interviews with his trainer and press coverage across the Creed films. Session structure, set-and-rep detail and the daily meal breakdown were never published, so we do not print a week for it. Documented, not endorsed."
+      "Assembled from interviews with his trainer and press coverage across the Creed films.\n\nSession structure, set-and-rep detail and the daily meal breakdown were never published, so we do not print a week for it. Documented, not endorsed."
   },
   "Brie Larson — Captain Marvel": {
     intro:
-      "Strength training first, appearance second, which is unusual enough in role prep to be the defining fact about it. Four full-body sessions a week built on barbell work and progressive loading, with hip thrusts, pushing and pulling patterns, and sled work reported repeatedly. The documented milestones were performance ones — pushing a loaded vehicle, deadlifting well over bodyweight, unassisted pull-ups — rather than a target weight. Nine months of it, which is what made the loading progressive rather than a crash block.",
+      "Strength training first, appearance second, which is unusual enough in role prep to be the defining fact about it.\n\nFour full-body sessions a week built on barbell work and progressive loading, with hip thrusts, pushing and pulling patterns, and sled work reported repeatedly.\n\nThe documented milestones were performance ones — pushing a loaded vehicle, deadlifting well over bodyweight, unassisted pull-ups — rather than a target weight.\n\nNine months of it, which is what made the loading progressive rather than a crash block.",
     sources:
-      "Assembled from interviews with her trainer and press coverage around the film's release. Weekly session order, exact loads and the diet were never published in a form we could print, so no week is shown. Documented, not endorsed."
+      "Assembled from interviews with her trainer and press coverage around the film's release.\n\nWeekly session order, exact loads and the diet were never published in a form we could print, so no week is shown. Documented, not endorsed."
   },
   "Zac Efron — Baywatch cut": {
     intro:
-      "A cut, not a build, and the reporting is consistent that the last few weeks were the hard part. A push/pull/legs split six days a week with the volume kept high, cardio added on top, and calories held low enough that the training became a means of holding muscle rather than adding it. He has since described the final phase — the point of the very visible result — as unpleasant and not something to repeat, which is a more useful piece of documentation than the routine itself.",
+      "A cut, not a build, and the reporting is consistent that the last few weeks were the hard part.\n\nA push/pull/legs split six days a week with the volume kept high, cardio added on top, and calories held low enough that the training became a means of holding muscle rather than adding it.\n\nHe has since described the final phase — the point of the very visible result — as unpleasant and not something to repeat, which is a more useful piece of documentation than the routine itself.",
     sources:
-      "Assembled from press interviews around the film and his own later comments on the process. No published session-by-session program exists, so we do not print one. Documented, not endorsed — and read his own retrospective before treating this as a target."
+      "Assembled from press interviews around the film and his own later comments on the process. No published session-by-session program exists, so we do not print one.\n\nDocumented, not endorsed — and read his own retrospective before treating this as a target."
   },
   "Henry Cavill — Superman build": {
     img: "p1788358300000-cavill.webp",
@@ -623,45 +623,45 @@ export const summaries = {
     imgPos: "50% 18%",
     credit: "",
     intro:
-      "A size block in the older sense: heavy compound work, an upper/lower rotation five days a week, and calories high enough to make the training productive. Deadlifts and squats anchor the reported programming, with the trainer's accounts emphasising progressive loading over variety. Later rounds of the role — and the Witcher work after it — reportedly added conditioning without dropping the strength base, so the same frame was maintained on less food than it was built on.",
+      "A size block in the older sense: heavy compound work, an upper/lower rotation five days a week, and calories high enough to make the training productive.\n\nDeadlifts and squats anchor the reported programming, with the trainer's accounts emphasising progressive loading over variety.\n\nLater rounds of the role — and the Witcher work after it — reportedly added conditioning without dropping the strength base, so the same frame was maintained on less food than it was built on.",
     sources:
-      "Assembled from his trainer's public posts and interviews across the Superman films and later roles. Set-and-rep schemes and macro splits were not published as a complete week, so none is printed here. Documented, not endorsed."
+      "Assembled from his trainer's public posts and interviews across the Superman films and later roles.\n\nSet-and-rep schemes and macro splits were not published as a complete week, so none is printed here. Documented, not endorsed."
   },
   "Terry Crews — fasted mornings": {
     intro:
-      "The distinguishing feature is the eating window, not the lifting. He has described training fasted in the morning and eating within a compressed window later in the day, held consistently for years rather than run as a block. The training itself is unglamorous — full-body sessions five days a week, moderate loads, treadmill work, done early. What makes it worth documenting is duration: this is a maintenance pattern that has survived decades, which is rarer than any single routine.",
+      "The distinguishing feature is the eating window, not the lifting. He has described training fasted in the morning and eating within a compressed window later in the day, held consistently for years rather than run as a block.\n\nThe training itself is unglamorous — full-body sessions five days a week, moderate loads, treadmill work, done early.\n\nWhat makes it worth documenting is duration: this is a maintenance pattern that has survived decades, which is rarer than any single routine.",
     sources:
-      "Assembled from his own interviews and public comments over several years. He has not published a set-and-rep program or a meal plan, so we do not print one. Documented, not endorsed — intermittent fasting suits some people and not others."
+      "Assembled from his own interviews and public comments over several years. He has not published a set-and-rep program or a meal plan, so we do not print one.\n\nDocumented, not endorsed — intermittent fasting suits some people and not others."
   },
   "Cristiano Ronaldo — in-season": {
     intro:
-      "In-season work for a footballer, which means the gym is subordinate to the match schedule. Reported elements are consistent across years: sprint and plyometric work, core and trunk training, and lifting kept short and explosive rather than heavy and slow. Sleep is treated as part of the program rather than a nicety. The point is availability — the volume is arranged so nothing interferes with playing, which is the opposite of how a hypertrophy block is built.",
+      "In-season work for a footballer, which means the gym is subordinate to the match schedule.\n\nReported elements are consistent across years: sprint and plyometric work, core and trunk training, and lifting kept short and explosive rather than heavy and slow.\n\nSleep is treated as part of the program rather than a nicety. The point is availability — the volume is arranged so nothing interferes with playing, which is the opposite of how a hypertrophy block is built.",
     sources:
       "Assembled from club reporting and published interviews. Clubs do not release session-level plans and none has been published, so the week is not printed here. Documented, not endorsed."
   },
   "LeBron James — in-season recovery": {
     intro:
-      "The reported emphasis is recovery infrastructure rather than training load: sleep volume, soft-tissue work, pool sessions, and lifting arranged to support a long season across many years. Strength work is present but subordinate — enough to hold the frame through eighty-plus games, not enough to interfere with them. The widely reported spend on recovery is the honest headline here, and the part least transferable to anyone without a staff.",
+      "The reported emphasis is recovery infrastructure rather than training load: sleep volume, soft-tissue work, pool sessions, and lifting arranged to support a long season across many years.\n\nStrength work is present but subordinate — enough to hold the frame through eighty-plus games, not enough to interfere with them.\n\nThe widely reported spend on recovery is the honest headline here, and the part least transferable to anyone without a staff.",
     sources:
       "Assembled from interviews with his longtime trainer and press coverage. No session-level program has been published, so none is printed. Documented, not endorsed."
   },
   "Gal Gadot — Wonder Woman prep": {
     intro:
-      "Athletic conditioning rather than a physique block. Reported work spans full-body strength five days a week, horse riding and sword work as part of the load, and a diet aimed at supporting long shoot days rather than cutting. The trainer's accounts stress building capability for the stunt work — the appearance followed from training that had a job to do.",
+      "Athletic conditioning rather than a physique block. Reported work spans full-body strength five days a week, horse riding and sword work as part of the load, and a diet aimed at supporting long shoot days rather than cutting.\n\nThe trainer's accounts stress building capability for the stunt work — the appearance followed from training that had a job to do.",
     sources:
       "Assembled from interviews with her trainer and press coverage around the films. Weekly structure and macros were never published in full, so no week is shown. Documented, not endorsed."
   },
   "Daniel Craig — Bond conditioning": {
     intro:
-      "Fifteen years of the same brief, which makes the through-line the interesting part. The reported approach is an upper/lower rotation with heavy compounds, conditioning kept separate from lifting, and — increasingly across the later films — training arranged around injury history and age rather than against them. His trainer has been explicit that the goal was looking capable rather than large, and that the physique was a by-product of being fit enough to shoot the action.",
+      "Fifteen years of the same brief, which makes the through-line the interesting part.\n\nThe reported approach is an upper/lower rotation with heavy compounds, conditioning kept separate from lifting, and — increasingly across the later films — training arranged around injury history and age rather than against them.\n\nHis trainer has been explicit that the goal was looking capable rather than large, and that the physique was a by-product of being fit enough to shoot the action.",
     sources:
       "Assembled from interviews with his trainer across the Bond films. No complete published week exists; set-and-rep detail and diet were not released. Documented, not endorsed."
   },
   "Serena Williams — off-court strength": {
     intro:
-      "The off-court work behind a twenty-year career, built around one idea: the gym exists to keep her on the court. Four sessions a week, full-body rather than split by muscle, weighted toward the things tennis punishes — single-leg strength, rotational power through the trunk, and shoulder work that is as much maintenance as it is training. Sled pushes and jump work carry the power end. Loads stay moderate; the aim was never a heavier squat, it was a first serve that still arrives in the third set, and a body that recovers between matches rather than between weeks.",
+      "The off-court work behind a twenty-year career, built around one idea: the gym exists to keep her on the court.\n\nFour sessions a week, full-body rather than split by muscle, weighted toward the things tennis punishes — single-leg strength, rotational power through the trunk, and shoulder work that is as much maintenance as it is training.\n\nSled pushes and jump work carry the power end. Loads stay moderate; the aim was never a heavier squat, it was a first serve that still arrives in the third set, and a body that recovers between matches rather than between weeks.",
     sources:
-      "Assembled from published interviews and training features across her career, plus accounts from her strength and conditioning staff. Session-by-session sets and reps have never been published, so we do not print a week for it — what you see above is the shape of the program, not an invented version of it. Documented, not endorsed."
+      "Assembled from published interviews and training features across her career, plus accounts from her strength and conditioning staff.\n\nSession-by-session sets and reps have never been published, so we do not print a week for it — what you see above is the shape of the program, not an invented version of it. Documented, not endorsed."
   }
 };
 
