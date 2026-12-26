@@ -6,6 +6,16 @@
 # so there is no SPA catch-all: unknown paths get a real 404 instead of a 200 with the wrong content.
 # Adding a program to programs.js therefore requires re-running the prerender.
 
+# Canonical host. Every page's canonical points at trainlikethem.com.
+# Launch step 2, once trainlikethem.com is confirmed loading: add a forced 301 from
+# https://trainlikethem.netlify.app/* to https://trainlikethem.com/:splat.
+# Left out at launch so a domain problem cannot take both addresses down.
+[[redirects]]
+  from = "https://www.trainlikethem.com/*"
+  to = "https://trainlikethem.com/:splat"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/index.html"
   [headers.values]
@@ -35,3 +45,134 @@
   for = "/support.js"
   [headers.values]
     Cache-Control = "public, max-age=300, must-revalidate"
+
+# Affiliate redirects. Kit items link to /go/<item>; swap a program here, not in pages.
+# Links carry rel="sponsored nofollow" in the page; /go/ is disallowed in robots.txt.
+[[redirects]]
+  from = "/go/whey"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fproducts%2Fphormula-1"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/creatine"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fproducts%2Fmicronized-creatine-monohydrate"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/dumbbells"
+  to = "https://imp.i277339.net/c/2307683/814975/11505"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/shoes"
+  to = "https://rei.pxf.io/c/2307683/1448521/17195"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/bottle"
+  to = "https://thermosllc.sjv.io/c/2307683/1815965/21643"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/foodjar"
+  to = "https://thermosllc.sjv.io/c/2307683/1815965/21643"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/bag"
+  to = "https://peak-design.pxf.io/c/2307683/1609019/18669"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/coffee"
+  to = "https://coffeebros.sjv.io/c/2307683/1574164/18282"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/soak"
+  to = "https://coach-soak.sjv.io/c/2307683/1549982/18089"
+  status = 302
+  force = true
+
+# Find it links (stack items). Product pages where 1st Phorm has one; collection pages otherwise.
+[[redirects]]
+  from = "/go/protein"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fcollections%2Fprotein"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/electrolytes"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fproducts%2Fhydration-daily"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/magnesium"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fcollections%2Fvitamins-minerals"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/vitamin-d3"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fcollections%2Fvitamins-minerals"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/fish-oil"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fcollections%2Fimmune-health"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/greens"
+  to = "https://1stphorm.sjv.io/c/2307683/3062647/37436?u=https%3A%2F%2F1stphorm.com%2Fcollections%2Fimmune-health"
+  status = 302
+  force = true
+
+# Gear page brand links. Eisenlink and PowerBlock go to Amazon (tag trainlikethem-20). NUOBELL and REP are not affiliate yet; swap the target here when a program is approved.
+[[redirects]]
+  from = "/go/eisenlink"
+  to = "https://www.amazon.com/dp/B0CTKHGVKG?tag=trainlikethem-20"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/nuobell"
+  to = "https://nuoathletics.com/collections/shop"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/powerblock"
+  to = "https://www.amazon.com/dp/B00A21NRNO?tag=trainlikethem-20"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/rep-quickdraw"
+  to = "https://repfitness.com/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go/foam-roller"
+  to = "https://rei.pxf.io/c/2307683/1448521/17195?u=https%3A%2F%2Fwww.rei.com%2Fproduct%2F876721%2Ftrigger-point-performance-the-grid-foam-roller"
+  status = 302
+  force = true
+
+# Amazon Associates (tag trainlikethem-20). Book link is a paperback search, since Audible cash purchases earn no commission.
+[[redirects]]
+  from = "/go/undisputed-truth"
+  to = "https://www.amazon.com/s?k=Undisputed+Truth+Mike+Tyson+paperback&i=stripbooks&tag=trainlikethem-20"
+  status = 302
+  force = true

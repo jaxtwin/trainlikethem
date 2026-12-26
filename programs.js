@@ -36,7 +36,8 @@ export const programs = [
       { title: "Novak Djokovic — movement week", who: "with training staff", split: "Hybrid", days: "5", level: "Advanced", cals: "2,900", kicker: "Mobility-led", goal: "Athletic", type: "Athlete", src: "Press interviews, 2019" },
       { title: "Zendaya — Dune prep", who: "with training staff", split: "Full body", days: "4", level: "Beginner", cals: "2,000", kicker: "Role prep · base", goal: "Athletic", type: "Actor", src: "Press interviews, 2021" },
       { title: "Idris Elba — kickboxing camp", who: "with Kieran Keddle", split: "Hybrid", days: "5", level: "Intermediate", cals: "2,700", kicker: "Fight prep", goal: "Lean", type: "Actor", src: "Documented series, 2016" },
-      { title: "Jessica Biel — long-term base", who: "with Ben Bruno", split: "Upper/lower", days: "4", level: "Intermediate", cals: "2,300", kicker: "Strength base", goal: "Strength", type: "Actor", src: "Trainer posts, 2018–2022" }
+      { title: "Jessica Biel — long-term base", who: "with Ben Bruno", split: "Upper/lower", days: "4", level: "Intermediate", cals: "2,300", kicker: "Strength base", goal: "Strength", type: "Actor", src: "Trainer posts, 2018–2022" },
+      { title: "Mike Tyson — peak conditioning", who: "with Cus D'Amato & Kevin Rooney", split: "Hybrid", days: "6", level: "Advanced", cals: "3,500", kicker: "Boxing · calisthenics", goal: "Athletic", type: "Athlete", src: "Camp accounts, 1982–88" }
     ];
 
 export const details = {
@@ -214,6 +215,46 @@ export const details = {
           { label: "Three days", head: "Alternate upper and lower", body: "Upper, lower, upper one week; lower, upper, lower the next. The percentage progression still works, it just advances a week slower." },
           { label: "No percentages", head: "Use RPE instead", body: "If you don't have a tested max, run the top sets at RPE 7 and add weight when five reps feel like four." },
           { label: "Dumbbells only", head: "Swap the four lifts", body: "Floor press, goblet squat, single-arm row and DB overhead press. Add a set to each to make up for the load ceiling." }
+        ],
+        eras: [
+          {
+            "label": "2023–24 · Deadpool & Wolverine",
+            "head": "Becoming Wolverine again, at 55",
+            "body": "Trained by Beth Lewis and Michael Ryan, and posted along the way. What he showed: deadlifts, curls, planks with Lewis spotting, and a 2,000 m row in 6:54.1. Food was the hard part by his account. He was at 4,500–5,000 kcal in January 2023 while still on Broadway, and in March posted a six-meal day from his chef, Mario Spina, of black bass, salmon, two chicken burgers and two sirloins, reported at over 8,000 kcal. For about a year and a half someone else prepared his meals and counted his macros. Asked on CNN in 2023 whether he had used steroids, he said no. No session-by-session program was published, so we don't print one.",
+            "src": "His Instagram posts and interviews, 2023–24, as reported by Variety (Mar 2023), Looper, ABC News and Fox News (Sept 2024) and TechRadar."
+          },
+          {
+            "label": "2026 · Training now",
+            "head": "Rowing tests and chain push-ups",
+            "body": "Still with Beth Lewis, and still posting. Rowing is the constant and he uses timed tests to track it: 5,000 m in 18:31.5 early in the year, 10,000 m in 38:22.2 in May, and a 2,000 m under seven minutes in July. Strength work he has posted includes deficit push-ups with his hands on weight plates and chains across his back. His caption on that one: \"Best to stay fit rather than chase it.\" Five-day splits attributed to him online this year are not sourced to him or his trainer, so we don't print them.",
+            "src": "His Instagram posts, 2026, as reported by British Rowing (Feb), IANS (May), Fitness Volt and Yardbarker (July) and CinemaBlend."
+          }
+        ],
+        faq: [
+          {
+            "q": "What is Hugh Jackman's Wolverine workout routine?",
+            "a": "For The Wolverine (2013), David Kingsbury's 16-week upper/lower block: four lifting days built on bench press, back squat, overhead press and deadlift at 70–85% of a tested max, plus one HIIT day and one steady-state cardio day. The full week is on this page."
+          },
+          {
+            "q": "How many days a week did he train?",
+            "a": "Four lifting days and two cardio days in the 2013 block, with Sunday off. The three-day and dumbbell-only versions above cover shorter weeks."
+          },
+          {
+            "q": "What did Hugh Jackman eat for Wolverine?",
+            "a": "About 3,600 kcal across six meals in the 2013 block, listed above. For Deadpool & Wolverine he posted a six-meal day reported at over 8,000 kcal, and has said his meals were prepared and his macros counted by someone else for about a year and a half."
+          },
+          {
+            "q": "How did he train for Deadpool & Wolverine?",
+            "a": "With trainers Beth Lewis and Michael Ryan, built on heavy lifting, rowing and a large prepared-meal surplus. He posted the work but no program was published, so we describe it rather than print a week. See \"Since then\" above."
+          },
+          {
+            "q": "How does Hugh Jackman train now?",
+            "a": "Strength work with Beth Lewis and regular timed rowing tests: 2,000 m under seven minutes and 10,000 m in 38:22.2 in 2026, by his own posts."
+          },
+          {
+            "q": "Is there a Hugh Jackman workout PDF?",
+            "a": "Yes. Save as PDF at the top of this page saves the 2013 week, meals, stack and adaptations as a printable page. PDFs circulating elsewhere are other sites' reconstructions."
+          }
         ]
       },
       "Arnold Schwarzenegger — golden era": {
@@ -390,12 +431,61 @@ export const progression = {
 
 // Photos for programs that don't have a full write-up yet.
 export const images = {
+  "Mike Tyson — peak conditioning": "p1792539842449-tyson.webp",
   "Serena Williams — off-court strength": "p1787495359095-serena.webp"
 };
 
 // Written summaries for programs whose full week isn't published yet. These
 // describe what is publicly documented and say plainly what isn't.
 export const summaries = {
+  "Mike Tyson — peak conditioning": {
+    "img": "p1792539842449-tyson.webp",
+    "alt": "Mike Tyson in the ring wearing the WBC, WBA and IBF heavyweight belts and red gloves",
+    "imgPos": "50% 20%",
+    "intro": "Six days a week in Catskill, New York, under Cus D'Amato and, after D'Amato's death in 1985, Kevin Rooney. The reported day starts with roadwork before dawn, puts sparring at midday, adds bag, pad and rope rounds in the afternoon, and threads bodyweight calisthenics through all of it in repeated sets. Loaded work was limited to shrugs. It took him to the heavyweight title at 20, in November 1986.",
+    "sources": "Assembled from accounts of the D'Amato and Rooney camps, Tyson's own memoir and interviews, and the 2008 documentary. The daily rep totals that circulate online have no dated primary source we could trace, so they are given as reported per-set figures, not as a prescription. Documented, not endorsed.",
+    "trail": [
+      {
+        "src": "D'Amato and Rooney camp accounts, 1982–88",
+        "note": "Day structure: roadwork, sparring, bag rounds"
+      },
+      {
+        "src": "Undisputed Truth, Tyson's memoir (2013)",
+        "note": "His own account of the Catskill years"
+      },
+      {
+        "src": "Tyson (2008 documentary)",
+        "note": "Interviews and period footage"
+      },
+      {
+        "src": "Daily totals (2,000 sit-ups, 500 dips, 500 push-ups)",
+        "note": "No traceable primary source — not printed as a plan",
+        "excluded": true
+      }
+    ],
+    "faq": [
+      {
+        "q": "What was Mike Tyson's workout routine in his prime?",
+        "a": "Under Cus D'Amato and Kevin Rooney: roadwork of about three to five miles before dawn, sparring around midday, afternoon rounds on the heavy bag, slip bag, pads and rope, and bodyweight calisthenics in sets through the day. Six days a week."
+      },
+      {
+        "q": "How many sit-ups did Mike Tyson do a day?",
+        "a": "The figure that circulates is 2,000, alongside 500 push-ups, 500 dips and 500 shrugs. We could not trace it to a dated primary source. The more conservative version is sets of 200 sit-ups and 50 each of push-ups, dips and shrugs, repeated through the day. Treat both as reported, not verified."
+      },
+      {
+        "q": "Did Mike Tyson lift weights?",
+        "a": "Very little in the D'Amato years. Shrugs with a light barbell are the only loaded work commonly reported. The rest was bodyweight work and boxing."
+      },
+      {
+        "q": "Who trained Mike Tyson?",
+        "a": "Cus D'Amato took him in at Catskill as a teenager, with Teddy Atlas assisting early on. Kevin Rooney trained him after D'Amato died in 1985 and through 1988."
+      },
+      {
+        "q": "Can I run Mike Tyson's routine?",
+        "a": "Not as reported. It was a full-time fighter's day. The usable part is the structure: calisthenics in small sets spread across the day, and conditioning built around a skill."
+      }
+    ]
+  },
   "Ryan Reynolds — Deadpool block": {
     intro:
       "Eight years of the same role, trained as maintenance punctuated by ramps. The reported work is an upper/lower rotation five days a week with an emphasis on shoulder health and mobility alongside the lifting — his trainer has been consistent that the goal was a physique that could survive the stunt schedule. Later rounds reportedly leaned harder on conditioning, with calories moderate rather than high.",
@@ -496,7 +586,12 @@ export const summaries = {
     intro:
       "A camp, which means a defined window with a weight target at the end of it. Reported components across camps are movement and mobility work, striking and sparring, conditioning in short high-intensity blocks, and lifting kept light and fast. The distinguishing feature is the weight cut in the final week — a competitive necessity documented repeatedly, and the single least advisable thing here for anyone not fighting.",
     sources:
-      "Assembled from camp reporting and interviews across several fights. Camps are not published in session detail. Documented, not endorsed — do not attempt a competitive weight cut without medical supervision."
+      "Assembled from camp reporting and interviews across several fights. Camps are not published in session detail. Documented, not endorsed — do not attempt a competitive weight cut without medical supervision.",
+    trail: [
+      { src: "Camp reporting across several fights", note: "Press coverage, multiple camps" },
+      { src: "Interviews with McGregor and camp staff", note: "Components described, not prescribed" },
+      { src: "Session-by-session programming", note: "Not published — no week printed here", excluded: true }
+    ]
   },
   "Tia-Clair Toomey — CrossFit block": {
     intro:
@@ -568,4 +663,368 @@ export const summaries = {
     sources:
       "Assembled from published interviews and training features across her career, plus accounts from her strength and conditioning staff. Session-by-session sets and reps have never been published, so we do not print a week for it — what you see above is the shape of the program, not an invented version of it. Documented, not endorsed."
   }
+};
+
+// Kit to run each program. Picked by us to fit the program, never "what X uses".
+// `go` items link through /go/<id> (netlify.toml redirects, rel="sponsored nofollow").
+// Items without `go` are waiting on Amazon Associates; they render with no link.
+export const kit = {
+  "items": {
+    "whey": {
+      "cat": "Supplement",
+      "name": "Whey protein",
+      "why": "Covers the protein target on the days appetite runs out before it does.",
+      "merchant": "1st Phorm",
+      "go": "whey"
+    },
+    "creatine": {
+      "cat": "Supplement",
+      "name": "Creatine monohydrate",
+      "why": "5 g a day, no loading phase. The one supplement here with a deep evidence base.",
+      "merchant": "1st Phorm",
+      "go": "creatine"
+    },
+    "dumbbells": {
+      "cat": "Equipment",
+      "name": "Adjustable dumbbells",
+      "why": "The four-day and dumbbell-only versions of this week run on one adjustable pair.",
+      "merchant": "Tempo",
+      "go": "dumbbells"
+    },
+    "shoes": {
+      "cat": "Equipment",
+      "name": "Running shoes",
+      "why": "Mileage needs a dedicated pair, retired somewhere around 600–800 km.",
+      "merchant": "REI",
+      "go": "shoes"
+    },
+    "bottle": {
+      "cat": "Kit",
+      "name": "Insulated bottle",
+      "why": "Long sessions and two-a-days. Stays cold through the whole training day.",
+      "merchant": "Thermos",
+      "go": "bottle"
+    },
+    "foodjar": {
+      "cat": "Kit",
+      "name": "Insulated food jar",
+      "why": "For the surplus weeks: five or six meals, some of them eaten away from home.",
+      "merchant": "Thermos",
+      "go": "foodjar"
+    },
+    "bag": {
+      "cat": "Kit",
+      "name": "Gym bag",
+      "why": "Two sessions a day means carrying two sessions' worth of kit.",
+      "merchant": "Peak Design",
+      "go": "bag"
+    },
+    "coffee": {
+      "cat": "Supplement",
+      "name": "Coffee",
+      "why": "Pre-dawn sessions. Caffeine 30–60 minutes before does the job most pre-workouts are sold for.",
+      "merchant": "Coffee Bros",
+      "go": "coffee"
+    },
+    "soak": {
+      "cat": "Recovery",
+      "name": "Recovery soak",
+      "why": "For the high-volume weeks, when the easy days have to actually feel easy.",
+      "merchant": "Coach Soak",
+      "go": "soak"
+    },
+    "bands": {
+      "cat": "Equipment",
+      "name": "Resistance bands",
+      "why": "Warm-ups, shoulder work and the travel version of the week."
+    },
+    "rope": {
+      "cat": "Equipment",
+      "name": "Jump rope",
+      "why": "Conditioning that fits in a hotel room."
+    },
+    "undisputed-truth": {
+      "cat": "Book",
+      "name": "Undisputed Truth, Mike Tyson with Larry Sloman (2013)",
+      "why": "His own account of the Catskill years under Cus D'Amato, and one of the sources for this profile.",
+      "merchant": "Amazon",
+      "go": "undisputed-truth"
+    },
+    "gloves": {
+      "cat": "Equipment",
+      "name": "Boxing gloves",
+      "why": "Bag and pad work. 14–16 oz for training."
+    },
+    "wraps": {
+      "cat": "Equipment",
+      "name": "Hand wraps",
+      "why": "Under the gloves, every striking session."
+    },
+    "pullup": {
+      "cat": "Equipment",
+      "name": "Pull-up bar",
+      "why": "Most of the bodyweight pulling volume in this program hangs off one."
+    },
+    "foam": {
+      "cat": "Recovery",
+      "name": "Foam roller",
+      "why": "Soft-tissue work on the easy days and after long sessions.",
+      "merchant": "REI",
+      "go": "foam-roller"
+    },
+    "rings": {
+      "cat": "Equipment",
+      "name": "Gymnastics rings",
+      "why": "Dips, rows and support holds at ranges a bar can't give you."
+    },
+    "belt": {
+      "cat": "Equipment",
+      "name": "Lifting belt",
+      "why": "For the top sets above roughly 80% of a max. Below that, leave it in the bag."
+    },
+    "kettlebell": {
+      "cat": "Equipment",
+      "name": "Kettlebell",
+      "why": "Swings and carries — the conditioning half of this week."
+    },
+    "rower": {
+      "cat": "Equipment",
+      "name": "Rowing machine",
+      "why": "The one constant across every era he has documented, and how he tests himself: 2k and 10k pieces."
+    }
+  },
+  "byProgram": {
+    "Mike Tyson — peak conditioning": ["gloves", "wraps", "rope", "undisputed-truth"],
+    "Chris Hemsworth — Thor mass block": [
+      "dumbbells",
+      "whey",
+      "creatine",
+      "bands",
+      "foodjar"
+    ],
+    "Hugh Jackman — Wolverine strength": [
+      "belt",
+      "creatine",
+      "whey",
+      "rower",
+      "dumbbells"
+    ],
+    "Michael B. Jordan — Creed hybrid": [
+      "gloves",
+      "wraps",
+      "rope",
+      "whey",
+      "bag"
+    ],
+    "Brie Larson — Captain Marvel": [
+      "dumbbells",
+      "kettlebell",
+      "creatine",
+      "whey"
+    ],
+    "Dwayne Johnson — off-season week": [
+      "dumbbells",
+      "whey",
+      "creatine",
+      "coffee",
+      "foodjar"
+    ],
+    "Zac Efron — Baywatch cut": [
+      "dumbbells",
+      "whey",
+      "rope",
+      "bottle"
+    ],
+    "Henry Cavill — Superman build": [
+      "dumbbells",
+      "whey",
+      "creatine",
+      "foodjar"
+    ],
+    "Terry Crews — fasted mornings": [
+      "coffee",
+      "dumbbells",
+      "whey",
+      "bottle"
+    ],
+    "Cristiano Ronaldo — in-season": [
+      "shoes",
+      "bands",
+      "foam",
+      "bottle"
+    ],
+    "LeBron James — in-season recovery": [
+      "foam",
+      "bands",
+      "soak",
+      "whey"
+    ],
+    "Gal Gadot — Wonder Woman prep": [
+      "dumbbells",
+      "kettlebell",
+      "bands",
+      "whey"
+    ],
+    "Daniel Craig — Bond conditioning": [
+      "dumbbells",
+      "rope",
+      "whey",
+      "bottle"
+    ],
+    "Jason Momoa — Aquaman build": [
+      "pullup",
+      "bands",
+      "whey",
+      "foodjar"
+    ],
+    "Tom Hardy — Warrior weight gain": [
+      "dumbbells",
+      "belt",
+      "whey",
+      "creatine"
+    ],
+    "Chris Evans — Captain America": [
+      "dumbbells",
+      "whey",
+      "creatine",
+      "foodjar"
+    ],
+    "Kumail Nanjiani — Eternals": [
+      "dumbbells",
+      "whey",
+      "creatine",
+      "foodjar"
+    ],
+    "Mark Wahlberg — 4 am block": [
+      "coffee",
+      "dumbbells",
+      "whey",
+      "bag",
+      "bottle"
+    ],
+    "Sylvester Stallone — Rocky IV era": [
+      "dumbbells",
+      "rope",
+      "gloves",
+      "whey"
+    ],
+    "Arnold Schwarzenegger — golden era": [
+      "dumbbells",
+      "belt",
+      "whey",
+      "foodjar"
+    ],
+    "Serena Williams — off-court strength": [
+      "dumbbells",
+      "bands",
+      "foam",
+      "bottle"
+    ],
+    "Simone Biles — conditioning week": [
+      "rings",
+      "pullup",
+      "bands",
+      "foam"
+    ],
+    "Conor McGregor — fight camp": [
+      "gloves",
+      "wraps",
+      "rope",
+      "soak",
+      "bottle"
+    ],
+    "Tia-Clair Toomey — CrossFit block": [
+      "kettlebell",
+      "rope",
+      "rings",
+      "creatine",
+      "bag"
+    ],
+    "Eliud Kipchoge — marathon week": [
+      "shoes",
+      "bottle",
+      "foam",
+      "soak"
+    ],
+    "David Goggins — volume base": [
+      "shoes",
+      "pullup",
+      "foam",
+      "soak",
+      "bag"
+    ],
+    "Ryan Reynolds — Deadpool block": [
+      "dumbbells",
+      "bands",
+      "foam",
+      "whey"
+    ],
+    "Scarlett Johansson — Black Widow": [
+      "kettlebell",
+      "bands",
+      "rings",
+      "whey"
+    ],
+    "Jason Statham — circuit weeks": [
+      "kettlebell",
+      "rope",
+      "dumbbells",
+      "bottle"
+    ],
+    "Ronnie Coleman — Mr. Olympia era": [
+      "belt",
+      "whey",
+      "creatine",
+      "foodjar"
+    ],
+    "Frank Zane — classic proportion": [
+      "dumbbells",
+      "whey",
+      "foodjar"
+    ],
+    "Katie Ledecky — dryland support": [
+      "bands",
+      "foam",
+      "bottle",
+      "whey"
+    ],
+    "Novak Djokovic — movement week": [
+      "bands",
+      "foam",
+      "rope",
+      "bottle"
+    ],
+    "Zendaya — Dune prep": [
+      "dumbbells",
+      "bands",
+      "bottle"
+    ],
+    "Idris Elba — kickboxing camp": [
+      "gloves",
+      "wraps",
+      "rope",
+      "bottle"
+    ],
+    "Jessica Biel — long-term base": [
+      "dumbbells",
+      "kettlebell",
+      "bands",
+      "creatine"
+    ]
+  }
+};
+
+// "Find it" links in each program's stack, by supplement name -> /go/<id>.
+// Supplements the gear page marks Skip (multivitamin, BCAAs, glutamine, liver tablets)
+// and bloodwork-only iron get no link on purpose.
+export const find = {
+  "Whey protein": "whey",
+  "Creatine monohydrate": "creatine",
+  "Whey or plant protein": "protein",
+  "Electrolytes": "electrolytes",
+  "Electrolyte drink": "electrolytes",
+  "Magnesium": "magnesium",
+  "Vitamin D3": "vitamin-d3",
+  "Fish oil": "fish-oil",
+  "Greens powder": "greens"
 };
