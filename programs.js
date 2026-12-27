@@ -688,8 +688,8 @@ export const kit = {
       "cat": "Equipment",
       "name": "Adjustable dumbbells",
       "why": "The four-day and dumbbell-only versions of this week run on one adjustable pair.",
-      "merchant": "Tempo",
-      "go": "dumbbells"
+      "merchant": "Amazon",
+      "go": "eisenlink"
     },
     "shoes": {
       "cat": "Equipment",
