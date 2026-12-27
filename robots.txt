@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /go/
 
-Sitemap: https://trainlikethem.netlify.app/sitemap.xml
+Sitemap: https://trainlikethem.com/sitemap.xml
